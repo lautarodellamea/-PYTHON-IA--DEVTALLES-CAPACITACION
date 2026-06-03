@@ -1,20 +1,33 @@
+# Entornos virtuales
 .venv/
 venv/
 env/
 
+# Variables de entorno (secretos)
 .env
 .env.local
 .env.production
 
+# Bytecode y caché de Python
 __pycache__/
-*.pyc
-*.pyo
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 
+# Empaquetado / build
 dist/
 build/
+*.egg-info/
 
+# Datos sensibles del proyecto
 data/private/
 
+# IDEs
 .vscode/settings.json
 .idea/
-EOF
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
